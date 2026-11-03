@@ -150,8 +150,11 @@
 .screenlayout
 .sqlite_history
 # Manage only SSH config; leave keys, known_hosts, and sockets unmanaged.
+# Set `skip_ssh_config = true` under [data] in chezmoi.toml to leave it unmanaged.
 .ssh/*
+{{ if not (dig "skip_ssh_config" false .) }}
 !.ssh/config
+{{ end }}
 .swt
 .talos
 .terraform.d
