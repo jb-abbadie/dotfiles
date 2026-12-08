@@ -1,11 +1,11 @@
 [tools]
-kubecolor = "0.8.0"
+kubecolor = "0.9.0"
 "cargo:stu" = "latest"
 slsa-verifier = "latest"
 watchexec = "2.8.0"
-oh-my-posh = "31.9.1"
-node = "26.13.0"
-oh-my-pi = { version = "18.16.0", rename_exe = "omp" }
+oh-my-posh = "33.4.2"
+node = "26.14.0"
+oh-my-pi = { version = "19.4.8", rename_exe = "omp" }
 
 [settings]
 idiomatic_version_file_enable_tools = []
